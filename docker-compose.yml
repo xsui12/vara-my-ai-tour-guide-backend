@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: vara
+      POSTGRES_USER: vara
+      POSTGRES_PASSWORD: vara
+    ports:
+      - "5432:5432"
+    volumes:
+      - vara_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  vara_postgres_data:
