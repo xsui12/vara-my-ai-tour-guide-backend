@@ -8,8 +8,6 @@ public class VaraApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(VaraApplication.class, args);
-		System.out.println("Started");
-		
 	}
 
 }

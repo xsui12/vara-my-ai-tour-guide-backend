@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: vara-backend
+  datasource:
+    url: ${VARA_DB_URL:jdbc:postgresql://localhost:5432/vara}
+    username: ${VARA_DB_USERNAME:vara}
+    password: ${VARA_DB_PASSWORD:vara}
+  jpa:
+    open-in-view: false
+  flyway:
+    enabled: true
